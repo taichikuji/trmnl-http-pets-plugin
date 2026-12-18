@@ -1,5 +1,7 @@
 # HTTP Pets
 
+[![TRMNL installs](https://badges.trmnl.us/badge/installs?recipe=323180)](https://trmnl.com/recipes/323180)
+
 HTTP status codes, delivered by a random animal on your TRMNL. Because a 502 Bad Gateway hurts slightly less when it's delivered by a confused duck.
 
 <a href="https://trmnl.com/recipes/323180"><img width="150" alt="Works with TRMNL" src="https://trmnl.com/images/brand/badges/light/works-with-trmnl/trmnl-badge-works-with-light.svg" /></a>
